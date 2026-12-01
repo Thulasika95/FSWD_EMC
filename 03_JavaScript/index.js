@@ -1,6 +1,6 @@
-let a = 10;
+var a = 10;
 {
-    var b=20;
+    let b=20;
     console.log(b);
 }
 console.log(a);
