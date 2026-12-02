@@ -13,3 +13,9 @@ console.log(div_style);
 for(let i=0; i<div_style; i++){
     div_style[i].style.color = 'red'
 }
+
+const tagName = document.getElementsByTagName('li')
+console.log(tagName)
+for(let i=0; i<tagName.length; i++){
+    tagName[i].style.display = 'inline'
+}
