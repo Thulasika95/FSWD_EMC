@@ -1,0 +1,16 @@
+body {
+    font-size: 20px;
+}
+
+h3 {
+    font-size: 30px;
+}
+#name {
+    color: blue;
+    font-size: 55px;
+}
+
+a {
+    color: lightseagreen;
+    font-weight: 800;
+}
