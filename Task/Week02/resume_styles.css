@@ -4,9 +4,10 @@ body {
 
 h3 {
     font-size: 30px;
+    color: rgb(49, 75, 160);
 }
 #name {
-    color: blue;
+    color: rgb(72, 72, 224);
     font-size: 55px;
 }
 
