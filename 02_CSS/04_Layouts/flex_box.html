@@ -8,15 +8,37 @@
         .container {
             background-color: gray;
             padding: 20px;
+            height: 80vh;
 
             /* default direction row----> */
             display: flex;
 
-            justify-content: space-evenly;
+            /* manually added space in between items */
+            gap: 10px;
+
+            flex-direction: column;
+            justify-content: center;
+
+            align-items: flex-end;
+
+            /* when smaller screen size adjustable items into the container */
+            flex-wrap: wrap;
         }
 
         .item {
             background-color: red;
+            /* flex-grow: 1; */
+            /* flex-shrink: 1; */
+
+        }
+
+        /* .item3 {
+            flex-grow: 3;
+        } */
+
+        .item4 {
+            /* control specific div styles */
+            align-self: flex-start;
         }
     </style>
 </head>
