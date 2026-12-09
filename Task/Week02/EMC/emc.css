@@ -91,21 +91,71 @@ h1 {
     padding-top: 20px;
 }
 
-.first_div_row, .first_div_row > span {
+.first_div_span {
     background-color: white;
     padding: 10px;
     border-radius: 25px;
 }
 
-.first_div_span, .first_div_span > span {
+.first_div_span > span {
     background-color: white;
-    padding: 10px;
-    border-radius: 25px;
 }
 
 .dot {
     color: #0aae5a;
     font-size: 20px;
+}
+
+.sec_div {
+    padding: 20px;
+}
+
+.sec_div_icons {
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.cal_icon {
+    background-color: yellow;
+}
+.briefcase {
+    background-color: lightblue;
+}
+.video {
+    background-color: lightgreen;
+}
+.rocket {
+    background-color: rgb(81, 172, 233);
+}
+
+.third_div_btn1 {
+    background-color: #00fa91;
+    border-radius: 10px;
+    padding: 15px 5px 16px 10px;
+}
+
+.third_div_a1 {
+    padding: 8px 10px;
+    border-radius: 6px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    font-weight: 900;
+}
+
+.third_div_span {
+    padding-bottom: 2px;
+    border-bottom: 1px solid lightgray;
+}
+
+.third_div_a2 {
+    text-decoration: none;
+    font-weight: 500;
+    color: black;
+}
+
+.third_div_span:hover {
+    border-bottom: 1px solid black;
 }
 /* 
 .span_row3 > span {
