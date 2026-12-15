@@ -90,6 +90,22 @@ nav a:hover {
     margin: 20px 0;
 }
 
+@media (max-width: 767px) {
+    .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-items: center;
+        background-image: url(https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1065&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D);
+    }
+
+    .hero img {
+        display: none;
+        /* width: 300px;
+        height: 300px; */
+    }
+}
+
 .btn {
     display: inline-block;
     background-color: white;
@@ -136,11 +152,11 @@ nav a:hover {
     }
 }
 
-@media (min-width: 468px) {
+/* @media (min-width: 468px) {
     body {
         background: pink;
     }
-}
+} */
 
 .card {
     width: 300px;
