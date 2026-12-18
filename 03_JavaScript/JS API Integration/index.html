@@ -4,18 +4,78 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>API Integration</title>
+    <style>
+        section {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        .card {
+            border: 1px solid black;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100px;
+            height: 100px;
+            border: 1px solid red;
+            border-radius: 50px;
+        }
+    </style>
 </head>
 <body>
-    
+    <!-- <section>
+        <div class="card">
+            <img src="https://json-server.dev/ai-profiles/44.png" alt="Webster Crooks">
+            <h3>Webster Crooks</h3>
+        </div>
+    </section> -->
+    <section>
+
+    </section>
 
     <script>
-        const users = fetch("https://fake-json-api.mock.beeceptor.com/users").then((res) => {
-            return res.json();
-        }).then((res) => {
-            console.log("res", res);
-        }).catch((err) => {
-            console.log("err", err);
-        })
+        const section = document.querySelector("section")
+
+        function displayUser(photoUrl, name){
+            const div = document.createElement("div")
+            div.className = 'card'
+            div.innerHTML = `<img src=${photoUrl} alt=${name}>
+                            <h3>${name}</h3>`
+            
+            console.log(div)
+            section.appendChild(div)
+        }
+        // const users = fetch("https://thulasi-fake-json-api.mock.beeceptor.com/user").then((responseAPI) => {
+        //     return responseAPI.json()
+        // })
+        // .then((responseAPI) => {
+        //     console.log("responseAPI", responseAPI)
+        // } ).catch((error) => {
+        //     console.log("error", error)
+        // })
+
+        async function apiConnect(){
+            try{
+            const users = await fetch("https://fake-json-api.mock.beeceptor.com/users")
+            const data = await users.json()
+            console.log(data)
+            for(let i = 0; i < data.length; i++){
+                const user = data[i]
+                const photoUrl = user.photo
+                const name = user.name
+                displayUser(photoUrl, name)
+            }
+            }
+            catch (error){
+                console.log("error", error)
+            }
+        }
+        apiConnect()
+
+        //console.log("users", users)
     </script>
 </body>
 </html>
