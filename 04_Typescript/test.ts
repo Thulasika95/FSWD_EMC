@@ -35,4 +35,14 @@ let users:userData = {
     }
 }
 
-console.log(users.place)
+// console.log(users.place)
+
+// function add(a:number, b:number){
+//     return a+b
+// }
+
+function add(a, b):number{
+    return a+b
+}
+
+add(4, 5)
